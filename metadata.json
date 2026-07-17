@@ -1,0 +1,6 @@
+{
+  "name": "Winee Media Thank You",
+  "description": "Thank you page for Winee Media application form submissions",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
